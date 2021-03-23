@@ -1,4 +1,4 @@
-# NeXuS for Neutron Imaging
+# 
 
 ## About the format
 
