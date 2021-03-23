@@ -6,3 +6,4 @@ Here we are going to provide a list of software tools that are compatible with t
 | KipTool | Image processing | GUI/Python | https://neutronimaging.github.io | Some NeXus support | Anders Kaestner|
 | Scipp | Data reduction |Python | https://scipp.github.io/ | To be checked | ESS/ISIS |
 | Mantid | Data reduction |GUI/Python | https://www.mantidproject.org | To be checked | International consortium |
+|ImageJ| Image processing| GUI/Java| https://fiji.sc | Plugin available | Open source project |
