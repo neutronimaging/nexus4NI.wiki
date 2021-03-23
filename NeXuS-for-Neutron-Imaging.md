@@ -1,4 +1,4 @@
-# About the format
+# [About the format](About-the-format)
 
 # Working group
 
