@@ -1,8 +1,8 @@
 Here we are going to provide a list of software tools that are compatible with the agreed NeXuS format.
 
-| Tool | Type | Web page | Status | Project lead |
-|---|---|---|---|---|
-| MuhRec | GUI/Python | https://neutronimaging.github.io | Some NeXus support | Anders Kaestner| 
-| KipTool | GUI/Python | https://neutronimaging.github.io | Some NeXus support | Anders Kaestner|
-| Scipp | Python | https://scipp.github.io/ | To be checked | ESS/ISIS |
-| Mantid | GUI/Python | https://www.mantidproject.org | To be checked | International consortium |
+| Tool | Purpose |Type | Web page | Status | Project lead |
+|---|---|---|---|---|---|
+| MuhRec | Tomography reconstruction |GUI/Python | https://neutronimaging.github.io | Some NeXus support | Anders Kaestner| 
+| KipTool | Image processing | GUI/Python | https://neutronimaging.github.io | Some NeXus support | Anders Kaestner|
+| Scipp | Data reduction |Python | https://scipp.github.io/ | To be checked | ESS/ISIS |
+| Mantid | Data reduction |GUI/Python | https://www.mantidproject.org | To be checked | International consortium |
