@@ -7,3 +7,5 @@ Here we are going to provide a list of software tools that are compatible with t
 | Scipp | Data reduction |Python | https://scipp.github.io/ | To be checked | ESS/ISIS |
 | Mantid | Data reduction |GUI/Python | https://www.mantidproject.org | To be checked | International consortium |
 |ImageJ| Image processing| GUI/Java| https://fiji.sc | Plugin available | Open source project |
+|HDFView| NeXus visualization tool | python | https://www.hdfgroup.org/downloads/hdfview/ | full NeXus support| HDF group|
+|Jupyter imaging| Set of applications to process images data | python/PyQt | https://github.com/neutronimaging/python_notebooks | No NeXus support |Jean Bilheux |
