@@ -1,5 +1,7 @@
 Here we will present how data for different experiment methods are about to be stored
 
+<<<TO DO: to make sure we are using the same terms, we need to define the following data mode>>>
+
 # White beam techniques
 
 ## Radiography
